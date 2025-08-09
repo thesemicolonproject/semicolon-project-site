@@ -1,0 +1,1 @@
+Resources folder for Netlify CMS collection (auto-generated pages).

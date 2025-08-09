@@ -1,0 +1,15 @@
+{
+  "title": "The Semicolon Project",
+  "description": "You Matter \u2014 supporting suicide survivors",
+  "author": {
+    "name": "Semicolon Project",
+    "email": "your-email@example.com"
+  },
+  "theme": {
+    "accent1": "#F8AFA6",
+    "accent2": "#FBB13C",
+    "accent3": "#E4572E",
+    "accent4": "#FFC15E",
+    "bg": "#222222"
+  }
+}
